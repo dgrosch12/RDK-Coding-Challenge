@@ -1,0 +1,3 @@
+# Weather CLI Application Dependencies
+# This application uses only Python standard library modules
+# No external dependencies are required
